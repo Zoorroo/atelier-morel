@@ -1,0 +1,28 @@
+{
+  "slug": "fruitiere-de-seynod",
+  "title": "Fruitière de Seynod",
+  "category": "rehabilitation",
+  "kindLabel": "Réhabilitation",
+  "location": "Seynod",
+  "department": "Haute-Savoie",
+  "year": 2022,
+  "surface": 320,
+  "budgetRange": "610–750 k€",
+  "programme": "Ateliers et logement de gardien",
+  "mission": "Complète, diagnostic compris",
+  "materials": "Pierre, voûtes, bois, zinc",
+  "energy": "Chaudière bois, isolation des combles",
+  "photosCredit": "Rendus de l’atelier",
+  "excerpt": "Une ancienne fruitière devenue ateliers. Les voûtes restent, le logement du gardien aussi.",
+  "paragraphs": [
+    "La fruitière n’était plus en service depuis longtemps. Les voûtes du rez-de-chaussée, elles, tenaient. Le projet les laisse apparentes et y installe deux ateliers.",
+    "À l’étage, un logement modeste pour la personne qui garde le lieu. La toiture a été refaite en zinc, dans le gabarit d’origine. Rien n’a été ajouté qui dépasse la silhouette du village."
+  ],
+  "featured": false,
+  "hero": { "seed": 7, "type": "gable", "sky": ["#d9d3c8", "#f3efe8"], "wall": "#d7d2c8", "wood": "#8d7358", "h": 520 },
+  "gallery": [
+    { "seed": 57, "type": "gable", "sky": ["#e4ddd2", "#f6f3ee"], "h": 640 },
+    { "seed": 58, "type": "long", "sky": ["#d2cdc4", "#ece7df"], "h": 640 }
+  ],
+  "plan": "fruitiere"
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "maison-du-bout-du-lac",
+  "title": "Maison du Bout du Lac",
+  "category": "logement",
+  "kindLabel": "Construction neuve",
+  "location": "Doussard",
+  "department": "Haute-Savoie",
+  "year": 2023,
+  "surface": 142,
+  "budgetRange": "480–590 k€",
+  "programme": "Maison de plain-pied, 3 chambres",
+  "mission": "Complète, de l’esquisse au chantier",
+  "materials": "Béton, mélèze, verre",
+  "energy": "RE2020, pompe à chaleur, toiture végétalisée",
+  "photosCredit": "Rendus de l’atelier",
+  "excerpt": "Une maison basse entre la roselière et la route, protégée par un long débord.",
+  "paragraphs": [
+    "Le terrain est presque plat, ce qui est rare ici, et très exposé au vent du lac. La maison s’allonge d’est en ouest. Le séjour occupe le milieu, les chambres les deux bouts.",
+    "Le débord de toiture tient lieu de brise-soleil. Il n’y a pas d’étage : la vue est déjà là, à hauteur d’homme, sur les roseaux."
+  ],
+  "featured": false,
+  "hero": { "seed": 6, "type": "long", "sky": ["#c5d0c8", "#e7eee6"], "ground": "#8fa184", "ground2": "#6d7a62", "sunx": 0.35, "h": 520 },
+  "gallery": [
+    { "seed": 46, "type": "long", "sky": ["#d4ddd4", "#f1f4ef"], "h": 640 },
+    { "seed": 47, "type": "long", "sky": ["#b9c6bc", "#e4ece4"], "sunx": 0.8, "h": 640 }
+  ],
+  "plan": "bout-du-lac"
+}

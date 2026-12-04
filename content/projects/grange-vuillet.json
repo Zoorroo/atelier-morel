@@ -1,0 +1,38 @@
+{
+  "slug": "grange-vuillet",
+  "title": "Grange Vuillet",
+  "category": "rehabilitation",
+  "kindLabel": "Réhabilitation",
+  "location": "Thônes",
+  "department": "Haute-Savoie",
+  "year": 2024,
+  "surface": 210,
+  "budgetRange": "540–680 k€",
+  "programme": "Grange agricole devenue maison",
+  "mission": "Complète, relevé de l’existant compris",
+  "materials": "Charpente ancienne, chaux, tuile",
+  "energy": "Isolation par l’intérieur, poêle, double flux",
+  "photosCredit": "Rendus de l’atelier",
+  "excerpt": "La charpente reste. Le soubassement est repris. Le sud s’ouvre sans effacer la grange.",
+  "paragraphs": [
+    "La grange était encore lisible : un volume agricole, une charpente saine, un soubassement fatigué par la pente. Nous avons gardé la silhouette et repris ce qui portait.",
+    "Le séjour prend toute la hauteur sous la ferme. Les chambres se glissent derrière, plus basses, pour laisser la grande nef au jour. Les nouvelles ouvertures sont peu nombreuses et toutes au sud."
+  ],
+  "featured": true,
+  "homeOrder": 2,
+  "hero": {
+    "seed": 3,
+    "type": "gable",
+    "sky": ["#c7d3da", "#eef2f2"],
+    "ground": "#e9ece9",
+    "ground2": "#cfd6d6",
+    "m1": "#dfe5e8",
+    "m2": "#b9c4c4",
+    "h": 520
+  },
+  "gallery": [
+    { "seed": 23, "type": "gable", "sky": ["#d5ddd8", "#f2f4f2"], "h": 640 },
+    { "seed": 24, "type": "gable", "sky": ["#c3cdd2", "#e6ecec"], "sunx": 0.2, "h": 640 }
+  ],
+  "plan": "grange"
+}

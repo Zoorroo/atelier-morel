@@ -1,0 +1,28 @@
+{
+  "slug": "atelier-des-aravis",
+  "title": "Atelier des Aravis",
+  "category": "logement",
+  "kindLabel": "Construction neuve",
+  "location": "La Clusaz",
+  "department": "Haute-Savoie",
+  "year": 2021,
+  "surface": 96,
+  "budgetRange": "310–390 k€",
+  "programme": "Atelier et habitation pour une céramiste",
+  "mission": "Complète, de l’esquisse au chantier",
+  "materials": "Béton, épicéa, ardoise",
+  "energy": "Poêle de masse, isolation renforcée",
+  "photosCredit": "Rendus de l’atelier",
+  "excerpt": "Un petit volume encastré dans la pente : l’atelier en bas, la pièce de vie au-dessus.",
+  "paragraphs": [
+    "Le programme est bref. Un tour, un four, une pièce pour vivre, une chambre. Le terrain est raide et déjà tenu par un mur de soutènement que nous avons repris dans le socle.",
+    "L’atelier est au niveau de la route, pour les livraisons. On monte de quelques marches pour habiter, face aux Aravis. La maison est petite et n’essaie pas de paraître plus grande."
+  ],
+  "featured": false,
+  "hero": { "seed": 10, "type": "gable", "sky": ["#b7c4c8", "#e4e8e6"], "ground": "#7d8a78", "ground2": "#5e6b58", "m1": "#9aa6aa", "m2": "#6e7c74", "h": 520 },
+  "gallery": [
+    { "seed": 90, "type": "gable", "sky": ["#c5d0d2", "#eef1f0"], "h": 640 },
+    { "seed": 91, "type": "long", "sky": ["#b9c4c0", "#e3e8e4"], "h": 640 }
+  ],
+  "plan": "aravis"
+}

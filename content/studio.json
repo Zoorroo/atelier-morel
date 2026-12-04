@@ -1,0 +1,47 @@
+{
+  "title": "L’atelier",
+  "lead": "Trois architectes à Annecy. Une pratique de maisons et de réhabilitations, tenue près du chantier.",
+  "manifesto": [
+    "Nous dessinons peu de projets à la fois. Chaque maison est une réponse à une pente, à une neige, à une lumière, et à la vie qui va s’y installer.",
+    "Le bois et la pierre ne sont pas un style. Ce sont les matériaux que le pays sait encore poser, entretenir et réparer.",
+    "Un plan doit se lire en trente secondes : où l’on entre, où l’on vit, comment l’eau et le soleil traversent la maison."
+  ],
+  "address": ["18 faubourg Sainte-Claire", "74000 Annecy", "France"],
+  "email": "contact@atelier-morel.example",
+  "zone": "Bassin annécien, Bauges, Aravis, et la Savoie voisine quand le projet le justifie.",
+  "founded": 2016,
+  "team": [
+    {
+      "name": "Camille Morel",
+      "role": "Associée, architecte HMONP",
+      "bio": "Fonde l’atelier en 2016 après dix ans en agence à Genève et à Lyon. Elle suit les maisons, de l’esquisse à la réception.",
+      "initial": "CM"
+    },
+    {
+      "name": "Inès Vallot",
+      "role": "Associée, architecte HMONP",
+      "bio": "S’occupe de l’existant : granges, fruitières, maisons de ville. Elle a travaillé à Chambéry avant de rejoindre l’atelier.",
+      "initial": "IV"
+    },
+    {
+      "name": "Marc Chenal",
+      "role": "Associé, architecte HMONP",
+      "bio": "Vient du chantier et des équipements. Il tient les détails, les entreprises et le calendrier une fois le permis obtenu.",
+      "initial": "MC"
+    }
+  ],
+  "refusals": [
+    {
+      "title": "Hors du massif",
+      "text": "Nous ne prenons pas de maisons loin de la Haute-Savoie et de la Savoie. Le suivi de chantier fait partie de la mission."
+    },
+    {
+      "title": "Trop petit, ou sans cadre",
+      "text": "En dessous de 200 000 € de travaux, ou sans budget ni terrain, nous ne pouvons pas ouvrir une étude."
+    },
+    {
+      "title": "Hors sujet",
+      "text": "Locaux commerciaux génériques, intérieurs seuls, et projets sans rapport avec le bâti ou le paysage ne sont pas notre travail."
+    }
+  ]
+}
