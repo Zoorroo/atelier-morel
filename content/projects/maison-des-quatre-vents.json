@@ -1,0 +1,30 @@
+{
+  "slug": "maison-des-quatre-vents",
+  "title": "Maison des Quatre Vents",
+  "category": "logement",
+  "kindLabel": "Construction neuve",
+  "location": "Talloires",
+  "department": "Haute-Savoie",
+  "year": 2025,
+  "surface": 168,
+  "budgetRange": "720–860 k€",
+  "programme": "Maison individuelle, 4 chambres",
+  "mission": "Complète, de l’esquisse au chantier",
+  "materials": "Béton matricé, mélèze, zinc",
+  "energy": "RE2020, pompe à chaleur",
+  "photosCredit": "Rendus de l’atelier",
+  "excerpt": "Une longue maison basse posée sur la pente, ouverte au sud sur le lac.",
+  "paragraphs": [
+    "Une longue maison basse posée sur la pente, ouverte au sud sur le lac. Le socle en béton matricé tient la terre ; l’étage en mélèze, en porte-à-faux, abrite les chambres.",
+    "La toiture plate végétalisée reprend l’eau de pluie pour le jardin. Les grandes baies sont protégées par le débord de l’étage, sans brise-soleil rapporté."
+  ],
+  "featured": true,
+  "homeOrder": 1,
+  "hero": { "seed": 5, "type": "long", "sky": ["#d6c7b4", "#efe6d8"], "sunx": 0.25, "h": 520 },
+  "card": { "seed": 2, "type": "long", "sky": ["#d6c7b4", "#efe6d8"], "sunx": 0.2, "h": 600 },
+  "gallery": [
+    { "seed": 15, "type": "long", "sky": ["#c9bba8", "#f3eee4"], "sunx": 0.7, "h": 640 },
+    { "seed": 16, "type": "long", "sky": ["#d5cfc4", "#e7efe8"], "sunx": 0.15, "h": 640 }
+  ],
+  "plan": "quatre-vents"
+}

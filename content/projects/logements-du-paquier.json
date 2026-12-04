@@ -1,0 +1,29 @@
+{
+  "slug": "logements-du-paquier",
+  "title": "Logements du Pâquier",
+  "category": "logement",
+  "kindLabel": "Petit collectif",
+  "location": "Annecy",
+  "department": "Haute-Savoie",
+  "year": 2024,
+  "surface": 980,
+  "budgetRange": "2,4–2,8 M€",
+  "programme": "Huit logements, local vélos et cour",
+  "mission": "Complète, en groupement avec un bureau d’études",
+  "materials": "Béton bas carbone, bois, enduit",
+  "energy": "RE2020, chaufferie collective",
+  "photosCredit": "Rendus de l’atelier",
+  "excerpt": "Huit logements en bord de Thiou. Un socle minéral, des étages de bois, une cour plutôt qu’un hall.",
+  "paragraphs": [
+    "Le terrain est étroit, entre une rue et le Thiou. Le projet tient dans cette épaisseur : un socle pour les vélos et les caves, deux étages de logements desservis par une coursive.",
+    "Les grands appartements regardent l’eau. Les plus petits donnent sur la cour, plantée, qui remplace le palier sombre. Le bois des façades vieillira sans demander une image neuve chaque année."
+  ],
+  "featured": true,
+  "homeOrder": 3,
+  "hero": { "seed": 4, "type": "stack", "sky": ["#aebfca", "#e7ebe9"], "mtn": false, "h": 520 },
+  "gallery": [
+    { "seed": 34, "type": "stack", "sky": ["#b7c6ce", "#eef1ee"], "mtn": false, "h": 640 },
+    { "seed": 35, "type": "stack", "sky": ["#c5d0d4", "#e6ebe8"], "sunx": 0.3, "h": 640 }
+  ],
+  "plan": "paquier"
+}

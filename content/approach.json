@@ -1,0 +1,30 @@
+{
+  "title": "La démarche",
+  "lead": "Quatre temps, toujours les mêmes. Nous les nommons pour que le coût, le délai et la décision restent lisibles.",
+  "steps": [
+    {
+      "number": "01",
+      "title": "La rencontre",
+      "text": "Nous venons sur le terrain. Nous écoutons la façon d’habiter, le budget de travaux, le calendrier et ce qui ne se négocie pas. Sans terrain ou sans ordre de grandeur, nous ne démarrons pas.",
+      "duration": "Une à deux semaines"
+    },
+    {
+      "number": "02",
+      "title": "L’esquisse",
+      "text": "Deux partis, rarement trois. Une maquette simple, un plan, une coupe sur la pente, et un coût au mètre carré honnête. Vous choisissez un chemin, ou vous vous arrêtez là.",
+      "duration": "Quatre à six semaines"
+    },
+    {
+      "number": "03",
+      "title": "Le projet",
+      "text": "Plans, matériaux, détails de façade, permis. Les entreprises sont consultées sur un dossier qu’elles peuvent chiffrer sans deviner. Le budget se resserre avant le chantier, pas pendant.",
+      "duration": "Trois à six mois"
+    },
+    {
+      "number": "04",
+      "title": "Le chantier",
+      "text": "Visites régulières, comptes rendus courts, détails dessinés au moment où ils servent. Nous restons jusqu’à la réception. La maison se juge sur place, pas sur une image.",
+      "duration": "Dix à dix-huit mois"
+    }
+  ]
+}

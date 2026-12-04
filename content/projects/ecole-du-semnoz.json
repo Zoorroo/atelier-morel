@@ -1,0 +1,28 @@
+{
+  "slug": "ecole-du-semnoz",
+  "title": "École du Semnoz",
+  "category": "equipement",
+  "kindLabel": "Équipement",
+  "location": "Annecy",
+  "department": "Haute-Savoie",
+  "year": 2023,
+  "surface": 1450,
+  "budgetRange": "3,1–3,6 M€",
+  "programme": "Quatre classes, préau et cour",
+  "mission": "Complète, concours restreint puis études",
+  "materials": "Bois, béton, verre, bac acier",
+  "energy": "RE2020, pompe à chaleur, ventilation double flux",
+  "photosCredit": "Rendus de l’atelier",
+  "excerpt": "Une extension d’école tournée vers la cour, à l’abri du vent qui descend du Semnoz.",
+  "paragraphs": [
+    "L’école existante manquait de classes et d’un préau utilisable l’hiver. L’extension s’adosse au bâtiment sans le copier : une barre basse, un préau profond, une cour protégée du nord.",
+    "Les salles sont traversantes. La lumière vient des deux côtés, les vestiaires sont dans l’épaisseur du mur, et la cour reste le centre. Le bois est réservé aux sous-faces, là où les enfants le touchent."
+  ],
+  "featured": false,
+  "hero": { "seed": 8, "type": "stack", "sky": ["#c9d4dc", "#eef2f0"], "wood": "#b08968", "h": 520 },
+  "gallery": [
+    { "seed": 68, "type": "stack", "sky": ["#d5dee4", "#f3f5f4"], "h": 640 },
+    { "seed": 69, "type": "long", "sky": ["#c3cfd6", "#e7eeea"], "mtn": true, "h": 640 }
+  ],
+  "plan": "semnoz"
+}

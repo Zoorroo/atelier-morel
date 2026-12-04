@@ -1,0 +1,28 @@
+{
+  "slug": "mediatheque-de-faverges",
+  "title": "Médiathèque de Faverges",
+  "category": "equipement",
+  "kindLabel": "Équipement",
+  "location": "Faverges",
+  "department": "Haute-Savoie",
+  "year": 2025,
+  "surface": 890,
+  "budgetRange": "2,1–2,5 M€",
+  "programme": "Salle de lecture, rayons, petit auditorium",
+  "mission": "Complète, de l’esquisse au chantier",
+  "materials": "Bois lamellé, verre, pierre locale",
+  "energy": "RE2020, géothermie",
+  "photosCredit": "Rendus de l’atelier",
+  "excerpt": "Une grande toiture basse sur le parc. La salle de lecture est une seule pièce, claire.",
+  "paragraphs": [
+    "La commune voulait une médiathèque qui ne fasse pas monument. Le bâtiment est une toiture, presque un auvent, posée entre la rue et le parc.",
+    "Tout le public tient dans une salle. Les rayons sont au fond, plus sombres, les tables près des vitrages. L’auditorium est une boîte dans la boîte, pour ne pas construire un deuxième édifice."
+  ],
+  "featured": false,
+  "hero": { "seed": 9, "type": "long", "sky": ["#d5dbe0", "#f4f1ea"], "sunx": 0.15, "wall": "#e4e0d8", "h": 520 },
+  "gallery": [
+    { "seed": 79, "type": "long", "sky": ["#c9d3d8", "#efece6"], "h": 640 },
+    { "seed": 80, "type": "long", "sky": ["#ddd6cc", "#f7f4ee"], "sunx": 0.85, "h": 640 }
+  ],
+  "plan": "mediatheque"
+}

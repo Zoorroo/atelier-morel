@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #f3f0ea;
+  --color-ink: #1d1d1b;
+  --color-muted: #6d6a63;
+  --color-accent: #b45f3c;
+  --color-accent-text: #9a4e30;
+  --color-line: #d9d3c7;
+  --color-body: #3b3934;
+  --color-plan: #f7f5f0;
+  --color-badge: #e0a12a;
+  --font-serif: var(--font-fraunces), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --spacing-18: 4.5rem;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--color-ink);
+  color: var(--color-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent-text);
+  outline-offset: 3px;
+}
+
+.frame svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--color-muted);
+  opacity: 1;
+}
+
+html.js .wizard-step {
+  display: none;
+}
+
+html.js .wizard-step.is-current {
+  display: block;
+}
+
+dialog {
+  border: 1px solid var(--color-line);
+  border-radius: 2px;
+  max-height: calc(100vh - 2rem);
+  color: var(--color-ink);
+  background: var(--color-bg);
+}
+
+dialog::backdrop {
+  background: rgb(29 29 27 / 72%);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .rise {
+    animation: rise 0.7s ease both;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise {
+    animation: none;
+  }
+}
